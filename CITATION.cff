@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the Ultralytics framework."
+title: "TriYOLO"
+authors:
+  - family-names: Zhao
+    given-names: Huilin
+  - family-names: Xu
+    given-names: Xing
+  - family-names: Dai
+    given-names: Peng
+  - family-names: Yang
+    given-names: Li
+preferred-citation:
+  type: article
+  title: "TriYOLO: Accuracy-Robustness Trade-Offs in Tri-Modal RGB-Thermal-Depth Object Detection under Reliability Gating, Branch Supervision, and Modality Dropout"
+  authors:
+    - family-names: Zhao
+      given-names: Huilin
+    - family-names: Xu
+      given-names: Xing
+    - family-names: Dai
+      given-names: Peng
+    - family-names: Yang
+      given-names: Li
+  journal: "Journal of Imaging"
+  year: 2026
+references:
+  - type: software
+    title: "Ultralytics"
+    authors:
+      - name: "Ultralytics"
+    version: "8.4.91"
+    url: "https://github.com/ultralytics/ultralytics"
+    license: "AGPL-3.0"

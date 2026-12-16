@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Datasets, trained weights and run outputs are not part of the code release.
+data/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
